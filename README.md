@@ -1,4 +1,4 @@
-# API SA 1- Node.Js + Express
+# API SA 1 - Node.Js + Express
 API REST com Node.js e Express para gerenciar tarefas (CRUD), utilizando
 armazenamento em memória (array), aplicando regras de negócio e retornando os status HTTP
 corretos.
